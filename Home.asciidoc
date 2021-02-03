@@ -38,4 +38,4 @@ Conversor:
 image::https://i.ibb.co/60Kr5nS/Captura.png[conversor]
 
 Desde información de la app el usuario puede visualizar datos relacionados con la aplicación como el equipo de desarrollo o las principales librerías y API utilizadas para su elaboración.
-https://i.ibb.co/0YK73jg/Captura.png
+image::https://i.ibb.co/0YK73jg/Captura.png[recursos utilizados]
