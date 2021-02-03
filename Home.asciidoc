@@ -1,0 +1,8 @@
+Bienvenido a la wiki de CoinMarket-Android!
+
+Manual de usuario
+El manual de usuario servirá para guiar al usuario sobre las herramientas que ofrece la aplicación y explicar el funcionamiento de cada componente.
+Al iniciar la aplicación el programa abre la actividad principal que es el home, donde muestra todas las monedas que forman la lista de divisas completa.
+
+
+image::https://i.ibb.co/g6S0CC7/Captura.png[pagina principal]
