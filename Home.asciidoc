@@ -4,5 +4,38 @@ Manual de usuario
 El manual de usuario servirá para guiar al usuario sobre las herramientas que ofrece la aplicación y explicar el funcionamiento de cada componente.
 Al iniciar la aplicación el programa abre la actividad principal que es el home, donde muestra todas las monedas que forman la lista de divisas completa.
 
+Menu principal de la aplicación:
+image::https://i.ibb.co/6BHP4VR/Captura.png[menu]
 
 image::https://i.ibb.co/g6S0CC7/Captura.png[pagina principal]
+
+Sobre la lista principal podemos realizar una búsqueda por nombre dentro de los elementos de la misma pulsando el botón con forma de lupa situado en la barra de aplicación.
+
+image::https://i.ibb.co/wpCqW20/Captura.png[busqueda]
+
+Para agregar una moneda a nuestra lista de favoritos pulsaremos la estrella que aparece en el holder de esta.
+image::https://i.ibb.co/mTZw5PX/Captura.png[favoritos]
+
+Si queremos dejar de seguir una moneda en la lista de favoritos simplemente tenemos que pulsar la papelera que aparecerá en el elemento a borrar o desde la lista principal de monedas seleccionando de nuevo el botón en forma de estrella. Para visualizar el cambio refrescaremos de nuevo la lista.
+
+Podremos ordenar por nombre, marketcap o por precio.
+image::https://i.ibb.co/84bw1Fb/Captura.png[ordenar]
+
+Podemos cambiar el porcentaje mostrado de la moneda seleccionando el siguiente símbolo en la barra de aplicación.
+image::https://i.ibb.co/jR8jp2H/Captura.png[tiempo]
+
+Podremos elegir entre USD (moneda por defecto), EUR o ZAR.
+image::https://i.ibb.co/1n1Cyx1/Captura.png[moneda]
+
+Podemos ver los detalles de una moneda específica pulsando sobre ella. Visualizaremos una grafica con los datos históricos registrados de la moneda y datos más concretos como el símbolo, el precio, precio en bitcoins, volumen en las últimas 24 horas, suministro disponible, suministro total, máximo suministro alcanzado, cambio en la ultima hora, cambio en las últimas 24 horas y el cambio en los últimos 7 días.
+
+image::https://i.ibb.co/tJxHGSY/Captura.png[valores moneda]
+
+El programa también ofrece la opción de definir alertas. Al abrir la actividad tendremos que elegir la moneda sobre la cual queremos diseñar la alarma y después introducir una cantidad para la operación.
+image::https://i.ibb.co/Vwg4CDz/Captura.png[alerta]
+
+Conversor:
+image::https://i.ibb.co/60Kr5nS/Captura.png[conversor]
+
+Desde información de la app el usuario puede visualizar datos relacionados con la aplicación como el equipo de desarrollo o las principales librerías y API utilizadas para su elaboración.
+https://i.ibb.co/0YK73jg/Captura.png
