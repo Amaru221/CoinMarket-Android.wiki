@@ -32,9 +32,11 @@ Podemos ver los detalles de una moneda específica pulsando sobre ella. Visualiz
 image::https://i.ibb.co/tJxHGSY/Captura.png[valores moneda]
 
 El programa también ofrece la opción de definir alertas. Al abrir la actividad tendremos que elegir la moneda sobre la cual queremos diseñar la alarma y después introducir una cantidad para la operación.
+
 image::https://i.ibb.co/Vwg4CDz/Captura.png[alertas]
 
 Conversor:
+
 image::https://i.ibb.co/60Kr5nS/Captura.png[conversor]
 
 Desde información de la app el usuario puede visualizar datos relacionados con la aplicación como el equipo de desarrollo o las principales librerías y API utilizadas para su elaboración.
