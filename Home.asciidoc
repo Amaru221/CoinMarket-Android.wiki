@@ -48,4 +48,4 @@ Desde información de la app el usuario puede visualizar datos relacionados con 
 
 image::https://i.ibb.co/0YK73jg/Captura.png[recursos]
 
-fin
+Advertencia: Las APIs utilizadas en esta aplicación se encuentran en una versión desactualizada. Si desea utilizar esta aplicación como base le recomiendo visitar las APIs indicadas.
