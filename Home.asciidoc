@@ -4,7 +4,8 @@ Manual de usuario
 El manual de usuario servirá para guiar al usuario sobre las herramientas que ofrece la aplicación y explicar el funcionamiento de cada componente.
 Al iniciar la aplicación el programa abre la actividad principal que es el home, donde muestra todas las monedas que forman la lista de divisas completa.
 
-Menu principal de la aplicación:
+Menú principal de la aplicación:
+
 image::https://i.ibb.co/6BHP4VR/Captura.png[menu]
 
 image::https://i.ibb.co/g6S0CC7/Captura.png[pagina principal]
@@ -14,6 +15,7 @@ Sobre la lista principal podemos realizar una búsqueda por nombre dentro de los
 image::https://i.ibb.co/wpCqW20/Captura.png[busqueda]
 
 Para agregar una moneda a nuestra lista de favoritos pulsaremos la estrella que aparece en el holder de esta.
+
 image::https://i.ibb.co/mTZw5PX/Captura.png[favoritos]
 
 Si queremos dejar de seguir una moneda en la lista de favoritos simplemente tenemos que pulsar la papelera que aparecerá en el elemento a borrar o desde la lista principal de monedas seleccionando de nuevo el botón en forma de estrella. Para visualizar el cambio refrescaremos de nuevo la lista.
